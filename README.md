@@ -22,7 +22,7 @@ cd hello-world
 
 ## Usage
 
-Open `index.html` in a web browser to see the page. To check the repository state, run:
+Open `index.md` on GitHub or visit the live site at https://sal-ma0.github.io/hello-world/. To check the repository state, run:
 
 ```bash
 git status
@@ -33,8 +33,9 @@ git status
 | File | Purpose |
 | --- | --- |
 | `README.md` | Project documentation |
-| `index.html` | Small example page |
+| `index.md` | GitHub Pages home page |
 | `LICENSE` | MIT license |
+| `_config.yml` | GitHub Pages settings |
 
 ## Contributing
 
