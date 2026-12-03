@@ -1,26 +1,55 @@
 # hello-world
 
-This is my first GitHub repository. I am using it to practice the GitHub flow.
+A small practice repository for learning Git and GitHub. I use it to try branches, commits, pull requests, issues, and GitHub Pages.
 
-## What I am learning
+## Table of contents
 
-- Creating a repository
-- Making a branch
-- Committing changes
-- Opening a pull request
+- [Installation](#installation)
+- [Usage](#usage)
+- [Project files](#project-files)
+- [Contributing](#contributing)
+- [License](#license)
+- [Credits](#credits)
 
-## Example
+## Installation
+
+This project does not need a package manager. Clone the repository:
 
 ```bash
-git status
+git clone https://github.com/sal-ma0/hello-world.git
+cd hello-world
 ```
-
-You can read more in the [GitHub Docs](https://docs.github.com/en/get-started).
 
 ## Usage
 
-Open `index.html` in a web browser. To check the repository state, run:
+Open `index.html` in a web browser to see the page. To check the repository state, run:
 
 ```bash
 git status
 ```
+
+## Project files
+
+| File | Purpose |
+| --- | --- |
+| `README.md` | Project documentation |
+| `index.html` | Small example page |
+| `LICENSE` | MIT license |
+
+## Contributing
+
+This is a personal learning repository, so I am not accepting outside contributions yet. If you want to practice, fork the repository and open a pull request.
+
+- [ ] Fork the repository
+- [ ] Create a branch
+- [ ] Open a pull request
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+## Credits
+
+- The GitHub Hello World guide
+- Pro Git by Scott Chacon and Ben Straub
+- [GitHub Docs](https://docs.github.com/)
