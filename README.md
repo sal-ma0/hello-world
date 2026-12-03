@@ -2,6 +2,9 @@
 
 A small practice repository for learning Git and GitHub. I use it to try branches, commits, pull requests, issues, and GitHub Pages.
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24766967.svg)](https://doi.org/10.5281/zenodo.24766967)
+
+
 ## Table of contents
 
 - [Installation](#installation)
@@ -54,3 +57,7 @@ This project is licensed under the MIT License. See the [LICENSE](LICENSE) file 
 - The GitHub Hello World guide
 - Pro Git by Scott Chacon and Ben Straub
 - [GitHub Docs](https://docs.github.com/)
+
+## Citation
+
+This project is archived on Zenodo. The DOI is [10.5281/zenodo.24766967](https://doi.org/10.5281/zenodo.24766967).
